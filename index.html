@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mi Portafolio - Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">JORGE GARCIA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMain">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#portfolio">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#services">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header id="home" class="hero" data-aos="fade-up">
+      <div class="container text-center">
+        <img src="img/IMG_8435.WEBP" alt="Foto" class="rounded-circle photo shadow mb-3" /> <!-- Hace que la imagen se muestre circular y una sombra sutil -->
+        <h1 class="display-5">
+          Hola, soy <span class="text-primary">JORGE GARCIA</span>
+        </h1>
+        <p class="lead text-muted">Desarrollador web Back-end | Apasionado por crear interfaces limpias.</p>
+        <a href="#portfolio" class="btn btn-primary btn-lg mt-3">Ver proyectos</a>
+      </div>
+    </header>
+
+    <!-- Sobre mí -->
+    <section id="about" class="py-5">
+      <div class="container" data-aos="fade-right">
+        <div class="row align-items-center">
+          
+          <div class="col-lg-6 mb-4">
+            <h2>Sobre mí</h2>
+            <p>
+              Soy desarrollador web con experiencia en múltiples tecnologías y
+              lenguajes de programación.
+            </p>
+          </div>
+
+          <!-- HABILIDADES -->
+          <div class="col-lg-6" data-aos="fade-left">
+            <h3>Habilidades</h3>
+
+            <div class="mt-4">
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>HTML y CSS</span><span>95%</span></div>
+                <div class="progress"><div class="progress-bar" style="width: 95%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>JavaScript</span><span>80%</span></div>
+                <div class="progress"><div class="progress-bar bg-info" style="width: 80%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>Java</span><span>70%</span></div>
+                <div class="progress"><div class="progress-bar bg-warning" style="width: 70%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>PHP</span><span>75%</span></div>
+                <div class="progress"><div class="progress-bar bg-danger" style="width: 75%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>Oracle Y Mysql</span><span>65%</span></div>
+                <div class="progress"><div class="progress-bar bg-secondary" style="width: 65%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>Docker</span><span>60%</span></div>
+                <div class="progress"><div class="progress-bar bg-dark" style="width: 60%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>Windows</span><span>95%</span></div>
+                <div class="progress"><div class="progress-bar bg-info" style="width: 95%"></div></div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between"><span>Linux</span><span>70%</span></div>
+                <div class="progress"><div class="progress-bar bg-success" style="width: 70%"></div></div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Portafolio -->
+    <section id="portfolio" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4">Proyectos</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="Proyecto 1" />
+              <div class="card-body d-flex flex-column">
+                <h5>Proyecto 1</h5>
+                <p>Descripción breve del proyecto.</p>
+                <a href="#" class="btn btn-outline-primary mt-auto">Ver proyecto</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="Proyecto 2" />
+              <div class="card-body d-flex flex-column">
+                <h5>Proyecto 2</h5>
+                <p>Descripción breve del proyecto.</p>
+                <a href="#" class="btn btn-outline-primary mt-auto">Ver proyecto</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROYECTO 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card project-card h-100 shadow-sm">
+              <img src="https://via.placeholder.com/800x450" class="card-img-top" alt="Proyecto 3" />
+              <div class="card-body d-flex flex-column">
+                <h5>Proyecto 3</h5>
+                <p>Otro proyecto añadido como pediste.</p>
+                <a href="#" class="btn btn-outline-primary mt-auto">Ver proyecto</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="services" class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Servicios</h2>
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <i class="fa-solid fa-code service-icon text-muted mb-3"></i>
+            <h5>Desarrollo Web</h5>
+            <p>Creación de sitios modernos y responsivos.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fa-solid fa-paintbrush service-icon text-muted mb-3"></i>
+            <h5>Diseño UI</h5>
+            <p>Interfaces limpias y usables.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <i class="fa-solid fa-database service-icon text-muted mb-3"></i>
+            <h5>Back-end</h5>
+            <p>Conexión con bases de datos y APIs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="mb-4">Contacto</h2>
+        <form class="row g-3 needs-validation" novalidate>
+          <div class="col-md-6">
+            <label class="form-label">Nombre</label>
+            <input type="text" class="form-control" required />
+            <div class="invalid-feedback">Introduce tu nombre.</div>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Correo</label>
+            <input type="email" class="form-control" required />
+            <div class="invalid-feedback">Correo no válido.</div>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Mensaje</label>
+            <textarea class="form-control" rows="5" required></textarea>
+            <div class="invalid-feedback">Escribe un mensaje.</div>
+          </div>
+
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Enviar</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 bg-dark text-light text-center">
+      <p class="mb-0">© 2025 JORGE GARCIA</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>AOS.init();</script>
+
+  </body>
+</html>
